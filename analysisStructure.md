@@ -121,7 +121,7 @@ Run from `build/Reconstruction`:
 cd Reconstruction
 
 ./../bin/DecodeGlb \
-  -in  $MYDATADIR/z_analysis/Decoded_CNAO2025_8040_TWBarCalib.root \
+  -in  /storage/gpfs_data/foot/shared/DataCNAO2025/data_test.00008101.physics_foot.daq.RAW._lb0000._FOOT-RCD._0001.data \
   -out $MYDATADIR/Decoded_Analysis_CNAO2025_8040_TWBarCalib_test.root \
   -exp CNAO2025 \
   -run 8040 \
